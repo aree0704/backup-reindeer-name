@@ -4,14 +4,19 @@
 [![rank](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/aree0704/backup-reindeer-name/rank.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/leaderboard)
 [![reward](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/aree0704/backup-reindeer-name/reward.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
 
-> Santa's backup reindeer gave her name as A. Reindeer, which raised questions even before the egg.
+> Santa's backup reindeer is named All Is Calm, and that's what Santa screams all the way down.
 
 ## How it was made
 
-106 lines from 16 angles went into `NOTES.md`. The first 68 were cut to 16, each of those was rewritten three
-ways, and the best eight were compared in pairs by the contest's criteria. The winner of that round was then
-challenged by 26 new lines, and one of them beat it. The best two were changed one word at a time, and the
-new leader held against 12 more lines. All the comparisons were made by the author; no judge model was run. The cuts and the reasons are in the notes.
+156 lines from 30 angles went into `NOTES.md`, in two rounds.
+
+The first round had 106 lines. Its winner was then shown to a small reader model that knew nothing about it, and the
+reader did not get it: the thing that made it funny was never in the line.
+
+The second round had 50 new lines and one more condition: a hurried reader must get the whole joke in one pass.
+Ten were kept, each was rewritten twice, checked for missing pieces, and compared with the other nine in both
+orders. The comparisons in the notes are the author's own; no judge model was run for them. The best
+eight are listed there in order.
 
 ## How to run it
 

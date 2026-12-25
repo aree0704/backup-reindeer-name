@@ -440,3 +440,217 @@ Checked: 97 characters, one line, plain characters, no quotes, no brand, no livi
 
 106 lines in five batches, from 16 angles, not counting the rewrites. All verdicts in this file are the author's own
 judgement. No judge model was run, so they show how the choice was made and not how the line will score.
+
+# Revision 2
+
+Started 2026-12-25 23:09 UTC. The egg line, the geese line and the zipper line were read by a small, quick reader
+that knew nothing about them, and it did not get them. The fault is the same in all three: the thing that makes the
+line funny (a goose, a costume, the height) is never in the line. I had called that "trusting the reader".
+
+New condition, before wit: a hurried reader gets the whole joke in one pass. The *meaning* may turn at the end,
+but no *thing* may be missing.
+
+## New angles
+
+17. **He misheard his name.** He took what people say to him for his name, and is pleased with it.
+18. **Others chose his name**, and they did not want him.
+19. **The name is a kind lie to Rudolph.**
+20. **He was meant for somebody else.** The gift tag is still on.
+21. **He got the job through the family.**
+22. **He chose his own name**, to get something.
+23. **The name gets in the way of a warning.**
+24. **The name was all the shop had left.**
+
+## Revision 2, lines, first batch
+
+107. Santa has told his backup reindeer "Not now" so many times that he thinks it's his name, and comes running.
+108. Santa's backup reindeer thinks his name is Where's Rudolph, and he's so proud that every child knows it.
+109. Every child who sees Santa's backup reindeer shouts "Where's Rudolph?", so that's his name now, and he waves.
+110. Santa's backup reindeer thinks his name is Oh, It's You, because that's what everyone says when he walks in.
+111. Santa's backup reindeer is named Unnecessary. The other reindeer picked it, and told her it was French.
+112. Santa asked his nine reindeer what to call the backup reindeer, and that's how she came to be named Nine Is Plenty.
+113. Santa let Rudolph name the backup reindeer. Rudolph went with Don't Get Comfortable.
+114. Rudolph got to name Santa's backup reindeer. He chose Don't Get Comfortable, and the next day he had the flu.
+115. Santa always tells Rudolph that nobody could replace him. He isn't lying: the backup reindeer's name is Nobody.
+116. "Nobody could ever replace you, Rudolph," said Santa, and Nobody, his backup reindeer, said thank you.
+117. Santa's backup reindeer is named Nobody, so when Rudolph asks who's in the next stall, Santa can look him in the eye.
+118. Santa's backup reindeer is named For Emily, after the tag he came with, and Emily keeps writing to ask where he is.
+119. Santa's backup reindeer still has a gift tag on that says "To Emily," so that's his name, and please don't tell Emily.
+120. Santa's backup reindeer was supposed to be somebody's present. His name is To Emily, and Santa owes Emily a letter.
+121. Santa's backup reindeer is named Take Your Brother, which is what Rudolph's mother said when Santa picked Rudolph.
+122. Santa picked Rudolph. Rudolph's mother said "Take your brother," and that's how the backup reindeer got his name.
+123. Santa let his backup reindeer choose her own name. She chose Rudolph, and now she answers first.
+124. Santa's backup reindeer changed his name to Santa when he found out who the cookies were for.
+125. Santa named his backup reindeer after himself, and since then every note that says "For Santa" is a problem.
+126. Santa's backup reindeer is named Tree, so when Santa screams "Tree!" he turns around and says "Yes?"
+127. Santa's backup reindeer is named Chimney. "Chimney!" yells Santa. "What?" says Chimney, and that's the chimney gone.
+128. Santa bought his backup reindeer the last stocking in the shop, which is why his name is Grandma.
+129. The shop had one mug left with a name on it, so Santa's backup reindeer is named World's Best Grandma.
+130. Santa's backup reindeer is named Grandma, because by December 24 that was the only stocking left.
+
+More angles: 25. **The name was meant to calm people.** 26. **The first thing Santa ever shouted at him.**
+27. **The box he came in.** 28. **The names say what the team does**, his too. 29. **A promise Santa keeps putting off.**
+30. **A child named him.**
+
+## Revision 2, lines, second batch
+
+131. Santa's backup reindeer is named All Is Calm, and that's what Santa screams all the way down.
+132. Santa named his backup reindeer All Is Calm, so as not to scare the children when he screams it over their roofs.
+133. Santa named his backup reindeer It's Fine, and tonight your whole street will hear him shouting it.
+134. Santa's backup reindeer is named Wait For Me, after what Santa yelled when she took off without him.
+135. Santa's backup reindeer is named Come Back, because she left before Santa had finished sitting down.
+136. Santa's backup reindeer is named Get The Ladder, because that's the first thing he hears after every landing.
+137. Santa's backup reindeer is named This Way Up, after the box he came in, and he flies upside down anyway.
+138. Santa's backup reindeer came in a box marked Do Not Drop. That's his name now, and it's also what he says to Santa.
+139. Dasher dashes, Dancer dances, Prancer prances, and Santa's backup reindeer is named Screamer.
+140. Dasher dashes, Dancer dances, and Santa's backup reindeer is named Napper, so your presents will be there by Thursday.
+141. Santa's backup reindeer is named Next Year, because that's when Santa keeps promising to let him fly.
+142. Santa promised the children they would meet the backup reindeer Next Year, then had to go and name him that.
+143. Santa let a four-year-old name the backup reindeer, so please welcome, in front of the sleigh, Poopy.
+144. Santa let a four-year-old name the backup reindeer. It took an hour, and his name is Also Rudolph.
+145. A little girl named Santa's backup reindeer Mommy, and now when he's stuck on a roof, nobody comes when he's called.
+146. Santa's backup reindeer is named Shh, because Santa only ever talks to him outside children's bedrooms.
+147. Santa's backup reindeer thinks his name is Shh, since that's all Santa says to him, and he answers very loudly.
+148. Mrs. Claus named Santa's backup reindeer Take A Scarf, so that Santa hears it one more time from the roof.
+149. Santa's backup reindeer is named Your Turn, and the other reindeer have been using it on Santa's dishes.
+150. Santa's backup reindeer is named Told You So. Mrs. Claus named him the night Rudolph caught cold.
+151. Mrs. Claus told Santa not to go out in that fog, so the backup reindeer he took is now named I Told You So.
+152. Santa's backup reindeer has the same name as Santa's mother, so nobody on the team dares to shout at her.
+153. Santa's backup reindeer is named Good Boy. He isn't; he's on the naughty list, and that's where they got the name wrong.
+154. Santa's backup reindeer is named Last Resort, and he has told his parents it's a hotel.
+155. Santa's backup reindeer is named Last Resort, and his mother thinks he works at a hotel.
+156. The other reindeer call Santa's backup reindeer Plus One, and he's bought a suit.
+
+50 new lines (107 to 156), 14 new angles.
+
+## Revision 2, cut to ten, two rewrites each
+
+The version that goes on is marked with *.
+
+**K, All Is Calm (131)**
+- *0. Santa's backup reindeer is named All Is Calm, and that's what Santa screams all the way down.
+- 1. Santa named his backup reindeer All Is Calm, so that nobody worries when he screams it all the way down.
+- 2. Santa named his backup reindeer All Is Calm, so the children won't worry when they hear him screaming it over the roof.
+- The reason in 1 and 2 is good, but "worries" warns the reader of the fall. The flat one falls without warning.
+
+**N, Nobody (115)**
+- 1. Santa isn't lying when he tells Rudolph that nobody could replace him. The backup reindeer is named Nobody.
+- *2. Santa promised Rudolph that nobody would ever replace him, then named his backup reindeer Nobody.
+- 2 has no "he isn't lying" to explain it. Santa does it, and the name is the last word.
+
+**U, Unnecessary (111)**
+- 1. Santa's backup reindeer is named Unnecessary, and she tells everyone it's French.
+- *2. Santa's backup reindeer is named Unnecessary, which the other reindeer told her is French for "beautiful."
+- 1 is shorter, but does she know? In 2 everything is on the table: who did it, what they said, that she believed it.
+
+**W, Where's Rudolph (108)**
+- 1. Santa's backup reindeer thinks his name is Where's Rudolph, and he can't get over how many children know it.
+- *2. Every child yells "Where's Rudolph?" at Santa's backup reindeer. He thinks it's his name, and that he's famous.
+- 2 says who yells it; 1 leaves that out, which is the old mistake.
+
+**T, Take Your Brother (121)**
+- *0. Santa's backup reindeer is named Take Your Brother, which is what Rudolph's mother said when Santa picked Rudolph.
+- 1. When Santa picked Rudolph, Rudolph's mother said "Take your brother," and that's still the backup reindeer's name.
+- 2. Santa's backup reindeer is named Take Your Brother, after what Rudolph's mother said the night he got the job.
+
+**Y, Tree (126)**
+- *0. Santa's backup reindeer is named Tree, so when Santa screams "Tree!" he turns around and says "Yes?"
+- 1. Santa named his backup reindeer Tree, which was lovely until he had to scream "Tree!" and got "Yes?"
+- 2. Santa's backup reindeer is named Tree. Santa: "Tree!" Tree: "Yes?" Tree: "Ow."
+
+**M, For Emily (118)**
+- *0. Santa's backup reindeer is named For Emily, after the tag he came with, and Emily keeps writing to ask where he is.
+- 1. Santa's backup reindeer is named For Emily, because of the gift tag, and Emily has written three times.
+- 2. Santa kept one present for himself: his backup reindeer, For Emily. Emily still writes.
+
+**L, Last Resort (155)**
+- 1. Santa's backup reindeer is named Last Resort, and he's told his mother it's a hotel.
+- *2. Santa's backup reindeer is named Last Resort, and his mother tells everyone he runs a hotel.
+
+**G, Grandma (130)**
+- 1. Santa's backup reindeer is named Grandma, because Santa got him the last stocking in the shop.
+- *2. Santa hired his backup reindeer on Christmas Eve, when the shop had one stocking left, so his name is Grandma.
+
+**C, Santa (124)**
+- *0. Santa's backup reindeer changed his name to Santa when he found out who the cookies were for.
+- 1. Santa's backup reindeer changed her name to Santa, and now the cookies are legally hers.
+- 2. Santa's backup reindeer read the note on the cookies, and the next day he changed his name to Santa.
+
+Left out: 112, 113, 114, 123 (good, but the same corner as N and U: who is jealous of whom), 134 (one turn),
+143 (a joke for four-year-olds), 145 and 148 (the reason is hard to follow), 153 (needs working out).
+
+## Five-word picture, and is every word in the line?
+
+| line | picture | in the line? |
+|---|---|---|
+| K | Santa falls, screaming "all is calm" | yes: Santa, screams, All Is Calm, down |
+| N | Santa tricks Rudolph with name | yes: promised, Rudolph, named, Nobody. "Tricks" is the meaning, not a thing |
+| U | reindeer trick her with insult | yes: other reindeer, told her, Unnecessary, "beautiful" |
+| W | he takes question for fame | yes: "Where's Rudolph?", thinks, name, famous |
+| T | mother makes Rudolph bring brother | yes: mother, Rudolph, Take Your Brother |
+| Y | he turns; they hit tree | almost: the hitting is left out, though "screams Tree" can mean little else |
+| M | Santa kept Emily's present reindeer | almost: "kept" follows from the tag and the letters |
+| L | mother takes resort for hotel | yes: mother, Last Resort, hotel |
+| G | last stocking says "Grandma" | almost: that stockings carry names is only known, not said |
+| C | he wants Santa's cookies | almost: that the note says "For Santa" is known, not said |
+
+K, N, U, W, T and L pass clean. Y and M pass if the reader is awake. G and C are the weakest.
+
+## Revision 2, the ten in pairs
+
+My own verdicts again, this time as a reader in a hurry; no model was called. Each cell is the row line's margin
+when shown first / when shown second; a minus means it lost, 0 means it could not be decided.
+
+| | N | U | W | T | Y | L | M | G | C | won |
+|---|---|---|---|---|---|---|---|---|---|---|
+| **K** | 1/0 | 1/1 | 1/1 | 2/1 | 2/1 | 2/2 | 2/2 | 3/2 | 3/2 | 9 |
+| **N** | | 1/0 | 1/1 | 1/1 | 2/1 | 2/1 | 2/2 | 2/2 | 3/2 | 8 |
+| **U** | | | 1/0 | 1/1 | 1/1 | 2/1 | 2/1 | 2/2 | 2/2 | 7 |
+| **W** | | | | 1/0 | 1/1 | 1/1 | 1/1 | 2/2 | 2/2 | 6 |
+| **T** | | | | | 1/0 | 1/1 | 1/1 | 2/1 | 2/2 | 5 |
+| **Y** | | | | | | 1/1 | 1/0 | 2/1 | 1/1 | 4 |
+| **L** | | | | | | | -1/-1 | 1/1 | 1/1 | 2 |
+| **M** | | | | | | | | 1/1 | 1/1 | 3 |
+| **G** | | | | | | | | | 1/0 | 1 |
+| **C** | | | | | | | | | | 0 |
+
+The reasons that decided:
+
+- **K-N.** N is ahead on the first criterion: Rudolph is in it and is replaced. K is ahead on wit: a calm name, then
+  a scream, then "all the way down", which adds the fall. N turns once, on its last word, and Nobody as a trick name is
+  as old as the Cyclops. K by a hair.
+- **K-U.** Both turn twice. K is shorter and there is something to see; U is a remark somebody made.
+- **K-W.** W is warmer, but it needs two sentences and a third clause.
+- **K-Y.** Both are Santa screaming on the way to something hard. Y is a dog called Duck in better clothes; K has the carol.
+- **N-U.** N does more for "backup", and is about Rudolph and Santa; in U the job plays no part.
+- **N-T.** T is a grin of recognition; N turns the promise into its opposite.
+- **U-W.** Both are fond of a name that is no compliment. U's last word does it alone.
+- **T-Y.** T explains how there came to be a spare at all; Y would work for any animal.
+- **L-M.** Last Resort is the first pun one would think of; Emily's reindeer is nobody's first thought.
+- **G, C.** Pleasant, but G needs the stockings explained and C says nothing about being the spare.
+
+Reasons to reject K: "All the way down" could for a moment be read as "down the chimney". It still works there. It does not
+say Rudolph. And irony between a gentle carol and a loud scream is a familiar kind of joke, though I know of no line like this one.
+
+K, one word at a time: "screams" ("yells" is what he does every year; "sings" would be another joke); "that's what" ("which
+is what" is weaker aloud); "all the way down" ("on the way down" loses the length of the fall, "until they land" ends safely).
+Nothing changed.
+
+## Shortlist, revision 2
+
+1. Santa's backup reindeer is named All Is Calm, and that's what Santa screams all the way down.
+2. Santa promised Rudolph that nobody would ever replace him, then named his backup reindeer Nobody.
+3. Santa's backup reindeer is named Unnecessary, which the other reindeer told her is French for "beautiful."
+4. Every child yells "Where's Rudolph?" at Santa's backup reindeer. He thinks it's his name, and that he's famous.
+5. Santa's backup reindeer is named Take Your Brother, which is what Rudolph's mother said when Santa picked Rudolph.
+6. Santa's backup reindeer is named Tree, so when Santa screams "Tree!" he turns around and says "Yes?"
+7. Santa's backup reindeer is named For Emily, after the tag he came with, and Emily keeps writing to ask where he is.
+8. Santa's backup reindeer is named Last Resort, and his mother tells everyone he runs a hotel.
+
+## Final, revision 2
+
+Santa's backup reindeer is named All Is Calm, and that's what Santa screams all the way down.
+
+93 characters, one line, plain characters, no brand, no living person, fine to read to a child. 156 lines in seven
+batches from 30 angles in the whole session. The next honest test is the one that caught the last line: a reader
+who has not seen these notes. Numbers 1 to 3 are close enough that such a reader could well change their order.
