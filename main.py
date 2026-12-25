@@ -5,14 +5,26 @@ import sys
 from pathlib import Path
 
 LINE = (
-    "Santa's backup reindeer is named Blizzard up to the zipper, "
-    "then Morris, who thinks they've landed."
+    "Santa's backup reindeer gave her name as A. Reindeer, "
+    "which raised questions even before the egg."
 )
 
 
+def problem(line: str) -> str:
+    """Say what is wrong with the line, or nothing if it can be written."""
+    if not line.strip():
+        return "the line is blank"
+    if len(line) > 160:
+        return f"the line has {len(line)} characters, the most is 160"
+    if len(line.splitlines()) != 1:
+        return "the text is more than one line"
+    return ""
+
+
 def main() -> int:
-    if not LINE.strip() or len(LINE) > 160:
-        print("the line must hold 1 to 160 characters", file=sys.stderr)
+    wrong = problem(LINE)
+    if wrong:
+        print(wrong, file=sys.stderr)
         return 1
     folder = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     folder.mkdir(parents=True, exist_ok=True)

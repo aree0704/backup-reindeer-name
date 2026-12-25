@@ -1,6 +1,6 @@
 # Notes: Santa's backup reindeer
 
-Started 2026-12-25 22:59 UTC.
+Started 2026-12-25 22:59 UTC, finished about 23:07 UTC: all the steps were done, in less than the 30 minutes planned.
 
 ## Angles: what is true about the spare that nobody has said yet
 
@@ -295,4 +295,148 @@ Doreen is funny too, but pulls the ear away from the last word.
 **The joint.** "up to the zipper, then Morris" / "as far as the zipper, then Morris" / "to the zipper and Morris after it".
 The first is the shortest that can be said without a stumble.
 
-Now: Santa's backup reindeer is named Blizzard up to the zipper, then Morris, who thinks they've landed. (98 or so)
+Now: Santa's backup reindeer is named Blizzard up to the zipper, then Morris, who thinks they've landed. (99)
+
+## Lines, third batch: a challenger for the leader
+
+Rule for this batch: the last word turns the whole line over. New angle 15: **the spare had to apply for the job**,
+and what applied may not have been a reindeer. Nobody has checked.
+
+69. Santa's backup reindeer is named Hush, and over Belgium she laid an egg.
+70. Santa's backup reindeer is named Thunder, and the other eight have agreed not to mention the egg.
+71. Santa's backup reindeer is named Reindeer, which seemed suspicious even before the egg.
+72. Santa's backup reindeer is named Definitely A Reindeer, and she'd like her egg back.
+73. Santa's backup reindeer is named Reindeer. She flies better than the other eight, and nobody has asked about the egg.
+74. Santa's backup reindeer put "Reindeer" on the form under Name, under Species, and, a little too fast, under Hobbies.
+75. Santa's backup reindeer gave her name as Reindeer, which raised questions even before the egg.
+76. Santa's backup reindeer passed the interview, the flying test and, during the medical, an egg.
+77. Santa's backup reindeer is named Rudolph's Cousin, and he's the first in the family with a beak.
+78. Santa's backup reindeer is named Reindeer, answers to Reindeer, and buries bones.
+79. Santa's backup reindeer is named Blitzen's Friend. Blitzen has never seen him before in his life.
+80. Santa's backup reindeer is named Reindeer, and one antler has started to bud.
+81. Santa's backup reindeer is named Fern, because by Christmas Eve that's what's left on her antlers.
+82. Santa's backup reindeer is named Bramble, and both antlers are from your hedge.
+83. Santa's backup reindeer is named Plan C. Plan B was Blitzen pushing.
+84. Santa's backup reindeer is named Hans, and the elves knew it was a ladder.
+
+71 and 75 are the find. The name does the work of its own (only something that isn't one would call
+itself that), and "the egg" turns the line over with a single plain noun. "Even before" takes the egg for granted,
+as if everyone had heard; the reader has to go and find the goose.
+
+## Lines, fourth batch: a challenger for the egg
+
+Angle 16: **he has no glowing nose, so he must hold the light himself**, and that has a price.
+
+85. Santa's backup reindeer, Beacon, holds the flashlight in her teeth, which is why she couldn't mention the mountain.
+86. Santa's backup reindeer holds the flashlight in his teeth, so his name is Mmf, which is also his word for mountain.
+87. Santa's backup reindeer is named Mmf. Take the flashlight out of his mouth and it's Geoffrey, but then it's dark.
+88. Santa's backup reindeer holds the flashlight in his teeth, so his name is Mmf, and so is "mountain."
+89. Santa's backup reindeer is named Gladys, and she has asked Santa to wipe his boots.
+90. Santa's backup reindeer is named Sorry. That's him now, on the conservatory.
+91. Santa's backup reindeer is named Excuse Me, and he's been trying to tell them about the tree since Oslo.
+92. Santa's backup reindeer is named Bells, so that people can get indoors.
+93. Santa's backup reindeer is named Petal. Santa says it slowly, with one hand out.
+94. Santa's backup reindeer gave her name as Reindeer, and everyone let it go until the egg.
+
+86 is the real rival: the missing nose, the name and the mountain all come out of one flashlight.
+92 and 93 are good short ones with a single turn.
+
+## The finalists, in pairs
+
+- **E** Santa's backup reindeer gave her name as Reindeer, which raised questions even before the egg.
+- **Z** Santa's backup reindeer is named Blizzard up to the zipper, then Morris, who thinks they've landed.
+- **F** Santa's backup reindeer holds the flashlight in his teeth, so his name is Mmf, which is also his word for mountain.
+- **H** Santa's backup reindeer is also named Rudolph, for the same reason your hamster lived to be nineteen.
+
+By criterion, in order:
+
+| pair | names the spare | wit | originality | economy | voice | verdict, first/second |
+|---|---|---|---|---|---|---|
+| E-Z | equal | E: the last word does it all at once; Z must be assembled | E: a costume is known, an egg is not | equal | E | E 2/1 |
+| E-F | F a little: the nose is missing | E: nothing is explained; F says "so" and "which is also" | E: flashlights are common in this field | E, by 20 characters | E, F needs a "Mmf" aloud | E 2/2 |
+| E-H | H a little | H's grin comes as fast; E's is bigger | E: a new name against a borrowed one | equal | equal | E 1/1 |
+| Z-F | F a little | Z: the danger is not spoken | Z | Z | Z | Z 1/even |
+| Z-H | H a little | equal | Z | equal | H | Z even/1 |
+| F-H | equal | H trusts the reader more | F | H | H | H 1/1 |
+
+E against stand-ins for the field, which I made up for this:
+
+| stand-in | verdict | reason |
+|---|---|---|
+| pun: "Santa's backup reindeer is Sub-Zero: he's a sub, and he's got zero flights." | E 4/4 | the pun is explained in the line itself |
+| sad understudy: "Meet Almost, Santa's backup reindeer: every year he polishes his bells and waits by a phone that never rings." | E 3/3 | a sigh, and seen before; E laughs |
+| computer: "Santa's backup reindeer is named Rudolph_final_v2, and he still won't open." | E 3/2 | quick and clean, but the reader knows it by "final" |
+
+**Reasons to reject E.** (1) "Reindeer" alone could look like no name at all. The answer is in "gave her name as": it is
+a lie told at the door, so the plainness is the joke. (2) A reader could stop at "the egg" for half a second.
+That half second is the joke; nothing in the line should fill it. (3) It does not say Rudolph. "Santa's backup reindeer"
+are its first three words, and that says it.
+
+## The best two, one word at a time
+
+**E: Santa's backup reindeer [gave her name as] [Reindeer], which [raised questions] [even before] [the egg].**
+
+- *gave her name as*: "is named" is shorter by two words, but then someone else named her and nobody is lying. "goes by"
+  is halfway. "signed in as" sounds like a computer. "told Santa she was" loses the name. Kept.
+- *her*: "his" makes the egg stranger, but then the reader stops to sort it out just where the line should land. Kept.
+- *raised questions*: "seemed suspicious" tells the reader what to think. "raised eyebrows" is a picture that gets in the way.
+  "the elves found odd" brings in people we don't need. "Raised questions" is what an office says, and stays flat. Kept.
+- *even before*: "well before" is weaker; "until the egg" (94) is kinder, but there the egg is news, and it is
+  funnier when everyone knows about it already. Kept.
+- *the egg*: "an egg" is news again; "the nest" says bird too slowly; "the eggs" is a farm. Kept.
+- *Reindeer*: the weak point, a judge could call it no name at all. Tried: Definitely A Reindeer (shouts), Regular
+  Reindeer (winks), Mrs. Reindeer (nearly), Reindeer Reindeerson (clowning), **A. Reindeer**.
+
+"A. Reindeer" against "Reindeer": with the initial it is a real name on a form and a bad alias at the same time, so there
+is a grin in the first half, before the egg. It costs two characters. Against it: a full stop inside the sentence,
+and a panicked "Reindeer" has a charm of its own, and reads a little cleaner aloud. By the order of the criteria the name
+and the wit come before the voice, so "A. Reindeer" wins, 1/1.
+
+**Z: Santa's backup reindeer is named Blizzard up to the zipper, then Morris, who thinks they've landed.**
+
+- *Blizzard*: "Glacier" and "Tempest" lose the z's. Kept.
+- *then Morris*: "and below that Morris" explains the suit. Kept.
+- *thinks*: "is sure" is more dangerous but slower; "has decided" is good and makes him stubborn; "thinks" is quickest. Kept.
+- *they've landed*: "it's landed" splits him from the suit. Kept.
+
+**E against Z again, both orders:** E 2 shown first, E 1 shown second. Z has the better picture, and it has two people to
+care for. But it asks the reader to build the suit, then the height, then the zipper. E asks for one thing, the goose, and
+gets it with the last word. E's idea is also the one nobody would guess from the first half.
+
+## Lines, fifth batch: beating the leader with its own idea, or without it
+
+95. Santa's backup reindeer, A. Reindeer, came with glowing references, mostly from other geese.
+96. Santa's backup reindeer gave her name as A. Reindeer and her references as two other geese.
+97. Santa's backup reindeer gave her name as A. Reindeer, her last job as reindeer, and her blood as cold.
+98. Santa's backup reindeer gave her name as A. Reindeer, and so did the one on her shoulders.
+99. Santa's backup reindeer signed the form A. Reindeer, in ink, all eight arms at once.
+100. Santa's backup reindeer is A. Reindeer, and Santa has decided not to ask about the pouch.
+101. Santa's backup reindeer gave her name as A. Reindeer and winters, for some reason, in Florida.
+102. Santa's backup reindeer is named Gust, and technically he has never flown, only been thrown.
+103. Santa's backup reindeer is named Sleet, and Rudolph sends her get-well cards in advance.
+104. Santa's backup reindeer is named Fog. When Rudolph's ill it's simpler to have him on our side.
+105. Santa's backup reindeer is named Hoarse, after a misunderstanding about the job ad.
+106. Santa's backup reindeer is named Lantern. She's a moth, but nobody's keener on the nose.
+
+Only 96 (call it **G**) is a real threat; the others are one turn, or a weaker animal.
+
+| pair | wit | originality | economy | voice | verdict, first/second |
+|---|---|---|---|---|---|
+| E-G | E: "egg" makes the reader find the goose; "geese" hands it over | equal, same idea | G, by a few words | G is one smooth sentence | E 1/1 |
+| G-Z | G: she gives herself away | G | G | G | G 2/1 |
+
+For G: no comment from a narrator, she does it all herself, and it is shorter. For E: the brief says a strong line
+"trusts the reader to finish the joke", and wit stands before economy. After "geese" there is nothing left to do; after "the egg"
+there is. E stays. G becomes the runner-up, ahead of Z.
+
+Also tried on E: dropping "even" (it loses the shrug), and "long before the egg" (then the egg has a date).
+
+## Final
+
+Santa's backup reindeer gave her name as A. Reindeer, which raised questions even before the egg.
+
+Checked: 97 characters, one line, plain characters, no quotes, no brand, no living person, fine to read to a child
+(who will get the egg first), not a joke I know from elsewhere, though a disguised animal is an old idea in general.
+
+106 lines in five batches, from 16 angles, not counting the rewrites. All verdicts in this file are the author's own
+judgement. No judge model was run, so they show how the choice was made and not how the line will score.
