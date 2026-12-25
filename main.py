@@ -4,7 +4,10 @@ import os
 import sys
 from pathlib import Path
 
-LINE = "Santa's backup reindeer thinks his name is Not Now."
+LINE = (
+    "Santa's backup reindeer is named Blizzard up to the zipper, "
+    "then Morris, who thinks they've landed."
+)
 
 
 def main() -> int:
