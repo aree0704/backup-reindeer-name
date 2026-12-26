@@ -851,3 +851,43 @@ Against the runner-up, "Who, Me?", by my own reading, no model called: Soup 1 sh
 song behind it and a name that is funnier aloud, but it comes to the spare only in the second half, and it needs the reader to
 remember the song. Soup says "Santa's backup reindeer" in its first three words and gives the name in its sixth.
 Against "This Tall": 1 and 0. That one is the quickest grin of the ten; it has one turn and nobody to be fond of.
+
+# Revision 4
+
+Four readers who knew nothing of these notes ranked the ten lines, shuffled, together with two older ones. Three put
+Guest Towel first and one put it fourth: mean place 1.75 of 12, the next line 3.75. "Instantly reads as second-string, a
+fresh image with a perfect payoff." I had it fifth. Soup, my first, landed in the lower half: too long before it grins.
+
+What I had missed: Guest Towel makes its point with the name itself, in the seventh word, and what follows only
+makes it truer. Soup needs three clauses to get there.
+
+The line: **Santa's backup reindeer is named Guest Towel. He hangs by the door looking perfect, and nobody has ever dared use him.**
+
+## Eight variants
+
+1. Santa's backup reindeer is named Guest Towel. He hangs by the door looking perfect, and nobody dares use him.
+   The last clause shorter. Quicker, but the years are gone: "has ever" holds all the Christmases he was not called.
+2. Santa's backup reindeer is named Guest Towel. He hangs by the door looking perfect, and even Santa is afraid to use him.
+   A new last clause. "Even Santa" brings in the boss, and it is funny that he too is shy of it. It is a little longer.
+3. Santa's backup reindeer is named Guest Towel. He hangs by the door looking perfect, and nobody has ever dared.
+   Stops one verb early. A good silence aloud, but a hurried reader has to supply the verb, and that cost us before.
+4. Santa's backup reindeer is named Guest Towel. He hangs by the door, perfect, and nobody has ever dared touch him.
+   Another verb. "Touch" is true of the towel, but "use" is true of the towel and of the spare, and that is the joke.
+5. Santa's backup reindeer, Guest Towel, hangs by the door looking perfect, and nobody has ever dared use him.
+   One sentence, shorter. The name goes by in passing, with no pause after it to grin in.
+6. Santa's backup reindeer is named Guest Towel. He looks perfect, and nobody has ever dared use him.
+   Without the door. The shortest that still works, but the picture goes with the door.
+7. Santa's backup reindeer is named Guest Towel. He's been hanging by the door since 1951, looking perfect and bone dry.
+   Another ending. "Bone dry" is a nice word to end on, but it has to be worked out, and the year is a habit of this field.
+8. Santa's backup reindeer is named Guest Towel. He hangs by the door looking perfect, and Santa dries his hands on his coat.
+   Shows it instead of saying it. A good picture, but whose coat? And Santa takes the last clause from the reindeer.
+
+## Choice
+
+A variant is taken only if it is plainly better aloud and not longer. 2 and 8 are longer, so they are out by the rule. The other
+six are shorter, and each loses something: 1 the years, 3 the verb, 4 the double meaning, 5 the pause, 6 the door, and 7, shorter by
+a single character, the plain ending.
+Aloud, "nobody has ever dared use him" falls on "ever", "dared" and "use", slows down, and stops. **The line stays as it is.**
+It is also the only wording that readers from outside have seen.
+
+The two best variants: 1, then 2.

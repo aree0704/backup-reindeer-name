@@ -5,9 +5,9 @@ import sys
 from pathlib import Path
 
 LINE = (
-    "Santa's backup reindeer is named Soup. "
-    "He makes it for Rudolph's colds, and it always works, "
-    "which is why you've never heard of him."
+    "Santa's backup reindeer is named Guest Towel. "
+    "He hangs by the door looking perfect, "
+    "and nobody has ever dared use him."
 )
 
 
@@ -19,6 +19,10 @@ def problem(line: str) -> str:
         return f"the line has {len(line)} characters, the most is 160"
     if len(line.splitlines()) != 1:
         return "the text is more than one line"
+    if line != line.strip():
+        return "the line starts or ends with a space"
+    if not (line.isascii() and line.isprintable()):
+        return "the line holds something other than plain characters"
     return ""
 
 
