@@ -5,8 +5,9 @@ import sys
 from pathlib import Path
 
 LINE = (
-    "Santa's backup reindeer is named All Is Calm, "
-    "and that's what Santa screams all the way down."
+    "Santa's backup reindeer is named Soup. "
+    "He makes it for Rudolph's colds, and it always works, "
+    "which is why you've never heard of him."
 )
 
 

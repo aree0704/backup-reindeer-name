@@ -654,3 +654,200 @@ Santa's backup reindeer is named All Is Calm, and that's what Santa screams all 
 93 characters, one line, plain characters, no brand, no living person, fine to read to a child. 156 lines in seven
 batches from 30 angles in the whole session. The next honest test is the one that caught the last line: a reader
 who has not seen these notes. Numbers 1 to 3 are close enough that such a reader could well change their order.
+
+# Revision 3
+
+"All Is Calm" was judged for real: 757th of 2,259. It was a cold gag: nobody in it wants anything, and nobody is fond of
+anybody. My own table had it winning all nine pairs, so my table measures what I like, not what wins.
+
+What to do now: a small scene first, true-sounding and warm, about the one who waits and is ready. Then a name that only
+this scene could give. Then a last clause that makes you grin and explains nothing. Nobody screams, nobody is made small.
+
+## Scenes
+
+- S1. **The sick bed.** Rudolph has a cold, and the one who would replace him is nursing him.
+- S2. **Reindeer games.** Rudolph was never picked. He remembers, now that he does the picking.
+- S3. **The school play.** A child with the smallest part writes to Santa about the reindeer with the smallest part.
+- S4. **The tenth carrot.** A child leaves one more, in case.
+- S5. **The height sign.** "You must be this tall."
+- S6. **The guest towel.** Too good to be used.
+- S7. **The ticket at the counter.** He took a number.
+- S8. **The child who counted wrong.** Santa doesn't like to correct her.
+- S9. **The spare key.** It lives with a neighbour.
+- S10. **The light left on.** Someone stays home so that the others can find it.
+- S11. **The team photo.** Someone has to take it.
+- S12. **Grandfather and the names.** He goes through all the others first.
+- S13. **Practice with a snowman.** The only passenger who never complains.
+- S14. **The day after.** Somebody goes round with what fell off the sleigh.
+- S15. **Four in the morning.** The one who can't sleep.
+- S16. **The folding chair.** Fetched from the cellar for one evening a year.
+- S17. **The mended harness.** Everything he has was someone else's first.
+
+## Revision 3, lines, S1 to S6
+
+**S1, the sick bed.** The whole field has a spare who hopes Rudolph falls ill. Turn that round: this one makes him well.
+157. Santa's backup reindeer is named Soup, which is what he brings Rudolph at the first sneeze, and why he has never flown.
+158. Santa's backup reindeer always gets Rudolph well by Christmas Eve, which is why you've never heard of Soup.
+159. Santa's backup reindeer is named Soup. Every year he cures Rudolph's cold by Christmas Eve, which is why you've never heard of him.
+160. Santa's backup reindeer is named Soup. He nurses Rudolph through every December cold, and it has never crossed his mind not to.
+161. Santa's backup reindeer is named Soup. Rudolph has had forty Christmas colds and has not missed one Christmas.
+162. When Rudolph sneezes, Santa looks at his backup reindeer, and his backup reindeer, Soup, goes to put the pan on.
+
+**S2, reindeer games.** Everyone knows Rudolph was left out. Nobody has asked what that made of him.
+163. Rudolph remembers not being picked for reindeer games, so he always picks Santa's backup reindeer first. His name is Who, Me?
+164. Santa's backup reindeer is named Who, Me? because that's what he says every time Rudolph picks him first.
+165. Rudolph won't join in any reindeer games unless Santa's backup reindeer plays too. His name is And Him.
+166. Santa's backup reindeer is named He's With Me, which is what Rudolph said the first time they tried to leave him out.
+
+**S3, the school play.** The smallest part, seen by the one who gives out the parts.
+167. Theo, third tree in the school play, wrote to ask the name of Santa's backup reindeer. Santa wrote back, "Theo. Why?"
+168. A boy who was third tree in the school play asked Santa what his backup reindeer is called. Santa asked how he spells his name.
+169. Santa's backup reindeer is named Theo, after the third tree in a school play, who knew everybody's lines.
+170. Santa's backup reindeer is named Third Tree, after the best performance Santa saw last year.
+
+**S4, the tenth carrot.** He gets his name from the only person who ever thought of him.
+171. Santa's backup reindeer is named Anybody Else, after the note on a tenth carrot that one girl left out.
+172. A girl left nine carrots and one more "for anybody else." Santa's backup reindeer had never been called by his name before.
+173. Santa's backup reindeer is named Anybody Else, from the note on a spare carrot. He meant to keep it forever, and managed a minute.
+174. One child left a tenth carrot, so now Santa's backup reindeer has a name, Tenth, and opinions about carrots.
+
+**S5, the height sign.** Everyone has stood under one.
+175. The sign says you must be this tall to pull the sleigh, so Santa's backup reindeer changed his name to This Tall.
+176. Santa's backup reindeer is named This Tall. He read the sign by the sleigh and did what he could.
+177. Santa's backup reindeer is named Nearly, after the pencil marks on the stable door. Last night Santa moved the line.
+178. Every birthday they measure Santa's backup reindeer against the stable door. His name is Stand Up Straight.
+
+**S6, the guest towel.** He isn't second-best, he is being saved.
+179. Santa's backup reindeer is named Guest Towel, because he's lovely, he's always ready, and nobody has ever dared use him.
+180. Santa's backup reindeer is named Guest Towel. He hangs by the door looking perfect, and Santa dries his hands on Rudolph.
+181. Santa's backup reindeer is named Good China. Santa is saving him for something special, and has been since 1911.
+182. Santa's backup reindeer is named For Best, so nobody has seen him since your grandmother put him away.
+
+So far S1 has the strongest ground. The name sounds like a real pet's, the reason is a kindness, and the kindness costs him
+his fame. S2 and S3 are close behind: in both somebody remembers what it was like.
+
+## Revision 3, lines, S7 to S17
+
+**S7, the ticket.** Hope with a number on it.
+183. Santa's backup reindeer is named Ninety-Two, after the ticket he took at the stable door. This morning they called ninety-one.
+184. Santa's backup reindeer is named Ninety-Two, after the ticket he was given in 1950. They're on six, but it's moving.
+185. Santa's backup reindeer took a number when he arrived, so his name is Ten. The other nine have told him it's going well.
+
+**S8, the child who counted wrong.** A mistake that somebody was kind enough to make true.
+186. Ella, age four, drew Santa with one reindeer too many. He went out and got a backup reindeer, and named him Ella Was Right.
+187. Santa's backup reindeer is named Ella Was Right, because she drew ten, and Santa only had nine.
+188. A girl drew Santa's sleigh with ten reindeer and colored the last one green. His backup reindeer is named Moss, and he doesn't mind the hat.
+
+**S9, the spare key.** What really happens to spare keys.
+189. Santa's backup reindeer is named Spare Key. He lives with a neighbor, who can no longer remember what he's for.
+190. Santa's backup reindeer is named Spare Key, so he sleeps under the flowerpot and everybody knows.
+
+**S10, the light left on.** The one at home has the one job nobody else can do.
+191. On the last roof Santa says "Home," and at the North Pole his backup reindeer, whose name is Home, puts the kettle on.
+192. Santa's backup reindeer stays behind with a lantern so the others can find the way. His name is Home, and they always head for him.
+193. Santa's backup reindeer is named Text When You Land, and he has never once gone to bed before they did.
+194. Santa's backup reindeer waits up with nine hot water bottles. His name is Ten, but he only ever fills nine.
+
+**S11, the team photo.** The one who is missing from the picture took it.
+195. Santa's backup reindeer has been in every team photo. He takes them, so his name is Bottom Left Corner.
+196. Santa's backup reindeer takes the team photo each year, so the only part of him anyone has seen is his name, Hoof.
+197. Santa's backup reindeer is named One More, because he takes the team photo and that's what he always says.
+
+**S12, grandfather and the names.** True in every family.
+198. Santa goes through everyone else's name first, like your grandmother, so his backup reindeer is named Dash-Dan-Rudo-You.
+199. Santa's backup reindeer is named Dasher-No-Comet-No-You, because Santa is, after all, a grandfather.
+200. Santa's backup reindeer is really named Oliver, but Santa has to go through the other nine to get there, so it's seldom reached.
+
+**S13, practice with a snowman.** He is ready, and there is one witness.
+201. Santa's backup reindeer is named Smooth, according to the snowman he practices with.
+202. Santa's backup reindeer practices all winter with a snowman in the sleigh. His name is Gentle, and the snowman still has his hat.
+203. Santa's backup reindeer trains with a snowman, whose only note so far is his name, Slower In The Sun.
+
+**S14, the day after.** Everybody has found a present in January.
+204. Santa's backup reindeer goes out on the twenty-sixth with whatever fell off the sleigh. His name is Behind The Couch.
+205. That present you found behind the couch in January came with Santa's backup reindeer. His name is There It Is.
+206. Santa's backup reindeer brings what fell off the sleigh. He's named There You Are, and you've said it to him every January.
+
+**S15, four in the morning.** Nobody is readier.
+207. Santa's backup reindeer is named Is It Time Yet, which is how he introduced himself to Santa, at four in the morning, in July.
+208. Santa's backup reindeer sleeps in his harness so he won't keep anyone waiting. His name is Jingles, and nobody else has slept since.
+209. Santa's backup reindeer is named Jingles, because he sleeps in his harness in case, and turns over a lot.
+
+**S16, the folding chair.** Every family has one, and someone who says he likes it.
+210. Santa's backup reindeer is named Folding Chair. You only see him at Christmas, and an uncle always says he prefers him.
+211. Santa's backup reindeer is named The Good Chair's Friend, and he comes up from the cellar once a year, a little cold.
+
+**S17, the mended harness.** Hand-me-downs carry names.
+212. Santa's backup reindeer wears Dasher's old harness, with the name still on it, and nobody at the Pole has the heart to say he isn't.
+213. Mrs. Claus had eight names sewn on eight blankets and some thread left over, so Santa's backup reindeer is named Bit.
+214. Santa's backup reindeer has worn nine others' old blankets, so by the labels his name is Property Of Blitzen.
+
+**Odd ones that came on the way**
+215. Santa's backup reindeer is named Hold My Mittens, because that's what every one of the nine says to him before they go.
+216. Santa's backup reindeer is named Bless You. Rudolph has a big nose and a short memory, and he hears it as a hello.
+217. Santa's backup reindeer is named Just Popping By, and he has just popped by the sleigh every evening since 1951.
+218. Santa's backup reindeer is named Bon Voyage. He makes the banner every year, and spells it differently each time.
+219. Santa's backup reindeer is named Window Seat, because that is where he has spent Christmas Eve, and he says you can see everything.
+220. The night Rudolph overslept, Santa's backup reindeer could have gone. Instead he woke him, so his name is Rise And Shine.
+
+64 new lines (157 to 220) from 17 scenes, and a few from none.
+
+## Revision 3, working on Soup
+
+The scene: Rudolph has a cold. The one reindeer who would gain by it makes him soup.
+
+- a. Santa's backup reindeer is named Soup. Every year he cures Rudolph's cold by Christmas Eve, which is why you've never heard of him.
+  Clear, but it never says that he makes soup. The name hangs in the air; the same missing piece as the egg, only smaller.
+- b. Santa's backup reindeer is named Soup, after what he brings Rudolph at the first sneeze, and why he has never flown.
+  Has the soup, but not that it helped.
+- c. Santa's backup reindeer always gets Rudolph well by Christmas Eve, which is why you've never heard of Soup.
+  The name last and a second meaning (who has never heard of soup?), but a hurried reader may trip on it.
+- d. Santa's backup reindeer is named Soup. He makes it for Rudolph's colds, and it always works, and he waves them off from the gate.
+  A lovely picture, a smile and not a grin.
+- e. Santa's backup reindeer is named Soup. He makes it for Rudolph's colds, and it always works, which is why you've never heard of him.
+  Everything is there: the soup, the cold, that it helps, and what it costs him. "It always works" is the first small grin,
+  since the reader sees what that does to him; "never heard of him" is the second. Nobody says that he is kind.
+
+**e** it is. Word by word: "makes it" (not "brings it": it is his own work); "for Rudolph's colds" (many, over the years); "it always
+works" (flat, a little proud); "never heard of him" (against "never flown": the reader is in it, and it is true). It mentions
+Rudolph and what would have to happen for the spare to be called, so nobody has to ask what a backup is.
+
+Reasons to reject it: "which is why you've never heard of ..." is a known turn of speech, and Soup is a gentle joke, so a loud
+one could win on the immediate grin. The first is carried by the reason being new. The second is the risk I take
+on purpose, since the loud one came 757th.
+
+## Shortlist, revision 3
+
+Ten scenes, best first. W is wit on a warm scene, P is pure wit. After each: why a hurried judge takes it over a good rival.
+
+1. Santa's backup reindeer is named Soup. He makes it for Rudolph's colds, and it always works, which is why you've never heard of him.
+   (W) Rivals have a spare who hopes Rudolph falls ill; this one cures him out of kindness and loses his own chance by it.
+2. Rudolph remembers not being picked for reindeer games, so he always picks Santa's backup reindeer first. His name is Who, Me?
+   (W) Everyone knows the song, nobody has heard what came after, and the name is also what he will say on the big night.
+3. The sign says you must be this tall to pull the sleigh, so Santa's backup reindeer changed his name to This Tall.
+   (P) Everyone has stood under that sign; the trick is complete on the last two words and needs nothing more.
+4. Theo, third tree in the school play, wrote to ask the name of Santa's backup reindeer. Santa wrote back, "Theo. Why?"
+   (W) Two words at the end are at once the punch line and the present.
+5. Santa's backup reindeer is named Guest Towel. He hangs by the door looking perfect, and nobody has ever dared use him.
+   (P) The others make the spare second-rate; this makes him too good to use, and every reader has that towel.
+6. Santa's backup reindeer is named Ninety-Two, after the ticket he took at the stable door. This morning they called ninety-one.
+   (P) The last word is a number, and it turns waiting into hope.
+7. Ella, age four, drew Santa with one reindeer too many, so he went out and got a backup reindeer, and named him Ella Was Right.
+   (W) It says why there is a spare at all, and the name is the kindest answer to a child.
+8. Santa's backup reindeer is named Spare Key. He lives with a neighbor, who can no longer remember what he's for.
+   (P) The name is plain, but the neighbor is true of every spare key there is.
+9. On the last roof Santa says "Home," and at the North Pole his backup reindeer, whose name is Home, puts the kettle on.
+   (W) A small exact ending after a long flight; the one who stayed behind is the one they fly to.
+10. Santa's backup reindeer is named Dasher-No-Comet-No-You, because Santa goes through everyone else's name first, like your grandmother.
+    (P) Known in every family, and funny aloud.
+
+## Final, revision 3
+
+Santa's backup reindeer is named Soup. He makes it for Rudolph's colds, and it always works, which is why you've never heard of him.
+
+132 characters, one line, plain characters, no brand, no living person, fine to read to a child.
+
+Against the runner-up, "Who, Me?", by my own reading, no model called: Soup 1 shown first, 1 shown second. "Who, Me?" has the
+song behind it and a name that is funnier aloud, but it comes to the spare only in the second half, and it needs the reader to
+remember the song. Soup says "Santa's backup reindeer" in its first three words and gives the name in its sixth.
+Against "This Tall": 1 and 0. That one is the quickest grin of the ten; it has one turn and nobody to be fond of.
